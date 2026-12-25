@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Post-Distribution Monitoring Tool Kit for Cash Programmes",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic templates for a post-distribution monitoring round in a basic-needs cash programme: household questionnaire, data analysis plan, data dictionary, data quality checklist and sampling log. Project names, locations and codes have been removed.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "post-distribution monitoring",
+    "questionnaire",
+    "data analysis plan",
+    "data dictionary",
+    "cash assistance"
+  ]
+}

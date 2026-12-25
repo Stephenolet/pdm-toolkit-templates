@@ -1,0 +1,54 @@
+variable,label,type,allowed_values,required,indicator
+interview_date,Interview date,date,,yes,
+enumerator_id,Enumerator ID,text,,yes,
+site,Site,select_one,from site list,yes,disaggregation
+zone,Zone or village,select_one,filtered by site,yes,
+case_id,Case ID from beneficiary list,text,must match sampling log,yes,
+sample_type,Primary or replacement,select_one,1 Primary; 2 Replacement,yes,
+consent,Consent given,select_one,1 Yes; 0 No,yes,
+respondent_sex,Sex of respondent,select_one,1 Female; 2 Male,yes,disaggregation
+respondent_age,Age of respondent,integer,18-110,yes,disaggregation
+hh_size,Number of household members,integer,1-30,yes,
+disability_any,Any member with a functional difficulty,select_one,1 Yes; 0 No,yes,disaggregation
+received_cash,Received cash in the last distribution,select_one,1 Yes; 0 No,yes,Coverage
+delivery_method,How cash was received,select_one,1-4,if received_cash=1,
+amount_received,Amount received,integer,>=0,if received_cash=1,Received full amount
+amount_as_expected,Amount matched expectation,select_one,1 Yes; 2 Less; 3 More; 99 Did not know,if received_cash=1,Received full amount
+travel_minutes,Travel time to collection point,integer,0-600,if received_cash=1,Access
+transport_cost,Transport cost to collect,integer,>=0,if received_cash=1,Access
+paid_fee,Asked for money or favour to receive cash,select_one,1 Yes; 0 No; 98 Prefer not to say,if received_cash=1,Paid a fee to access cash
+use_food,Spent cash on food,binary,1 Yes; 0 No,if received_cash=1,Cash use
+use_health,Spent cash on health,binary,1 Yes; 0 No,if received_cash=1,Cash use
+use_education,Spent cash on education,binary,1 Yes; 0 No,if received_cash=1,Cash use
+use_debt,Spent cash on debt repayment,binary,1 Yes; 0 No,if received_cash=1,Cash use
+decision_maker,Who decided on spending,select_one,1-4,if received_cash=1,
+market_access,Could buy needed items locally,select_one,1-3,yes,Market access
+fcs_staples,Days eating cereals and tubers,integer,0-7,yes,Food consumption score
+fcs_pulses,Days eating pulses,integer,0-7,yes,Food consumption score
+fcs_veg,Days eating vegetables,integer,0-7,yes,Food consumption score
+fcs_fruit,Days eating fruit,integer,0-7,yes,Food consumption score
+fcs_meat,Days eating meat fish or eggs,integer,0-7,yes,Food consumption score
+fcs_milk,Days eating milk and dairy,integer,0-7,yes,Food consumption score
+fcs_sugar,Days eating sugar,integer,0-7,yes,Food consumption score
+fcs_oil,Days eating oil and fat,integer,0-7,yes,Food consumption score
+lcs_sold_assets,Sold household assets,select_one,10; 20; 30; 9999,yes,Livelihood coping
+lcs_borrowed,Borrowed money or food,select_one,10; 20; 30; 9999,yes,Livelihood coping
+lcs_reduced_health_edu,Reduced health or education spending,select_one,10; 20; 30; 9999,yes,Livelihood coping
+lcs_sold_productive,Sold productive assets,select_one,10; 20; 30; 9999,yes,Livelihood coping
+lcs_begging,Begged,select_one,10; 20; 30; 9999,yes,Livelihood coping
+lcs_sold_house,Sold house or land,select_one,10; 20; 30; 9999,yes,Livelihood coping
+safe_registration,Felt safe at registration,select_one,1 Yes; 0 No; 98 Prefer not to say,yes,Safety
+safe_collection,Felt safe collecting cash,select_one,1 Yes; 0 No; 98 Prefer not to say,yes,Safety
+safe_after,Felt safe after receiving cash,select_one,1 Yes; 0 No; 98 Prefer not to say,yes,Safety
+tension,Cash caused tension,select_one,1 Yes; 0 No; 98 Prefer not to say,yes,Unintended effects
+treated_with_respect,Treated with respect by staff,select_one,1 Yes; 0 No,yes,Accountability
+satisfaction_amount,Satisfaction with amount,select_one,1-5,yes,Satisfaction
+satisfaction_timing,Satisfaction with timing,select_one,1-5,yes,Satisfaction
+satisfaction_method,Satisfaction with delivery method,select_one,1-5,yes,Satisfaction
+knows_feedback_channel,Knows how to give feedback,select_one,1 Yes; 0 No,yes,Accountability
+feedback_used,Feedback used and response,select_one,1-3,yes,Accountability
+needs_covered,Share of basic needs covered,select_one,1-5,yes,Needs met
+safety_dignity_change,Change in safety and dignity,select_one,0-3,yes,Outcome
+coping_reduced,Cash reduced need for coping strategies,select_one,1 Yes; 0 No,yes,Outcome
+interview_issue,Problem during interview,select_multiple,,no,Data quality
+referral_offered,Referral offered,select_one,1 Yes; 0 No,yes,
